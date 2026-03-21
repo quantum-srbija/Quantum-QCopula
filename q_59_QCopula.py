@@ -18,8 +18,8 @@ np.random.seed(SEED)
 random.seed(SEED)
 algorithm_globals.random_seed = SEED
 
-CSV_DRAWN = "/Users/4c/Desktop/GHQ/data/loto7hh_4582_k22.csv"
-CSV_ALL   = "/Users/4c/Desktop/GHQ/data/kombinacijeH_39C7.csv"
+CSV_DRAWN = "/data/loto7hh_4582_k22.csv"
+CSV_ALL   = "/data/kombinacijeH_39C7.csv"
 
 MIN_VAL = [1, 2, 3, 4, 5, 6, 7]
 MAX_VAL = [33, 34, 35, 36, 37, 38, 39]
@@ -189,7 +189,7 @@ if __name__ == "__main__":
 
 """
 Ucitano izvucenih kombinacija: 4582
-Graf svih kombinacija: /Users/4c/Desktop/GHQ/data/kombinacijeH_39C7.csv
+Graf svih kombinacija: /data/kombinacijeH_39C7.csv
   Primer: [1, 2, 3, 4, 5, 6, 7] ... [1, 2, 3, 4, 5, 6, 9]
 
 --- Kvantni kernel (ZZFeatureMap, 5q, reps=1) ---
@@ -206,7 +206,7 @@ Graf svih kombinacija: /Users/4c/Desktop/GHQ/data/kombinacijeH_39C7.csv
 
 ==================================================
 Predikcija (QCopula, deterministicki, seed=39):
-[1, 6, 13, 17, 18, 25, 38]
+[1, x, 13, y, 18, z, 38]
 ==================================================
 """
 
